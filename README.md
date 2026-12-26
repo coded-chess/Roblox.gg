@@ -18,3 +18,6 @@ If the game doesn't load, please refresh the page or come back later.
 
 ## Play Now
 https://coded-chess.github.io/Roblox.gg/
+
+## 🌎 codedICTintelligence 
+
