@@ -21,3 +21,6 @@ https://coded-chess.github.io/Roblox.gg/
 
 ## 🌎 codedICTintelligence 
 
+
+if you do this steps maybe the game is shut down
+
